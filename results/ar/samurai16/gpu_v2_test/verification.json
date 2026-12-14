@@ -1,0 +1,42 @@
+{
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "data_sha256_matches_v2_test": true,
+  "per_board_rows": 6000,
+  "per_board_row_count_ok": true,
+  "index_field": "board",
+  "indices_consecutive_0_to_5999": true,
+  "solved_field": "valid",
+  "csv_solved_count": 0,
+  "predicted_tokens_shape": [
+    6000,
+    1359
+  ],
+  "predicted_tokens_shape_ok": true,
+  "summary_keys": [
+    "batch_size",
+    "by_difficulty",
+    "checkpoint",
+    "checkpoint_sha256",
+    "checkpoint_step",
+    "data",
+    "data_sha256",
+    "decoding",
+    "device",
+    "forward_passes_per_board",
+    "gpu_name",
+    "model",
+    "num_boards",
+    "overall",
+    "precision",
+    "torch_version",
+    "total_inference_seconds"
+  ],
+  "summary_total": 6000,
+  "summary_total_ok": true,
+  "ALL_CHECKS_PASSED": true,
+  "cell_level_clue_retention": 0.0626,
+  "boards_with_all_clues_kept": 0.0,
+  "best_token_alignment_shift": 0,
+  "unique_predicted_boards": 5994,
+  "note": "Cell accuracy 0.0625 == 1/16 == chance. Alignment checked: shift 0 is best, so this is a genuine model failure, not an evaluator misalignment. Outputs are diverse (5994/6000 unique), so not mode collapse."
+}

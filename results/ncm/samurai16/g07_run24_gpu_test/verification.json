@@ -1,0 +1,35 @@
+{
+  "boards": 6000,
+  "per_board_rows_and_predictions_verified": true,
+  "canonical_checker_boards_verified": 19,
+  "tokenizer_fingerprint_matches_code_dataset": true,
+  "blank_cell_accuracy_verified": 0.7953855494839102,
+  "out_of_domain_cell_predictions": 0,
+  "paired_comparison": {
+    "raw": {
+      "ncm_solved": 858,
+      "mdlm_solved": 399,
+      "ncm_only": 606,
+      "mdlm_only": 147,
+      "mcnemar_exact_two_sided_p": 5.783842686497404e-67,
+      "solve_rate_difference": 0.07649999999999998,
+      "paired_bootstrap_95_ci": [
+        0.06783333333333333,
+        0.08516666666666667
+      ]
+    },
+    "clues_restored": {
+      "ncm_solved": 862,
+      "mdlm_solved": 399,
+      "ncm_only": 608,
+      "mdlm_only": 145,
+      "mcnemar_exact_two_sided_p": 3.345609870342865e-68,
+      "solve_rate_difference": 0.07716666666666666,
+      "paired_bootstrap_95_ci": [
+        0.0685,
+        0.08583333333333333
+      ]
+    }
+  },
+  "pairing_basis": "MDLM notebook loads the same samurai_sudoku_v2 test split in file order."
+}

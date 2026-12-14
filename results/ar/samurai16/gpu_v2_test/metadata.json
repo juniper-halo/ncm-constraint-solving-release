@@ -1,0 +1,15 @@
+{
+  "model": "ar",
+  "checkpoint": "latest.pt",
+  "checkpoint_sha256": "afb85d7061f7869e4ed86a11ce1ee80cd1e0ddd3492dc27eed08b96db83e956e",
+  "checkpoint_step": 10000,
+  "data": "samurai_16_test.pt",
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "num_boards": 6000,
+  "batch_size": 256,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "torch_version": "2.15.0+cu132",
+  "precision": "bf16",
+  "decoding": "greedy"
+}

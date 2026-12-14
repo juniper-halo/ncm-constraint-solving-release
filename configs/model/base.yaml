@@ -1,0 +1,4 @@
+# Shared training settings across models (each model defines its own architecture for v1).
+training:
+  budget: TBD               # same across AR / MDLM / NCM; confirm compute first
+seed: 0

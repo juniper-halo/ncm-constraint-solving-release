@@ -1,0 +1,16 @@
+{
+  "model": "mdlm",
+  "checkpoint": "main.pt",
+  "checkpoint_sha256": "804881bbf25f743eb936c8062a4b2ebd87308f204c198a30807f071272a60cf0",
+  "checkpoint_step": 10000,
+  "data": "samurai_16_test.pt",
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "num_boards": 6000,
+  "batch_size": 100,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "torch_version": "2.15.0+cu132",
+  "precision": "fp16",
+  "decoding": "confident_first_12_passes",
+  "notebook_sha256": "05cdcb7e9f8f2fd0b95517b14aa2d31f88bb09258e6f5516eb1f8323a37fe108"
+}

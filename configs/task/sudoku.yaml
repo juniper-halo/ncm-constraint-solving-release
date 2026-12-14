@@ -1,0 +1,9 @@
+task: sudoku
+train:
+  num_instances: 100000     # proposal: 100k-500k per task
+  val_fraction: 0.05
+  num_clues: [31, 45]       # training covers the easier range only (TBD exact bounds)
+test:
+  in_distribution: {num_instances: 1000}
+  hard: {num_clues: [25, 30]}
+  relabeled: true           # permute digits; validity must not change

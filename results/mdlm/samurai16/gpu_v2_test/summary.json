@@ -1,0 +1,120 @@
+{
+  "model": "mdlm",
+  "checkpoint": "main.pt",
+  "checkpoint_sha256": "804881bbf25f743eb936c8062a4b2ebd87308f204c198a30807f071272a60cf0",
+  "checkpoint_step": 10000,
+  "data": "samurai_16_test.pt",
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "num_boards": 6000,
+  "batch_size": 100,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "torch_version": "2.15.0+cu132",
+  "precision": "fp16",
+  "decoding": "confident_first_12_passes",
+  "notebook_sha256": "05cdcb7e9f8f2fd0b95517b14aa2d31f88bb09258e6f5516eb1f8323a37fe108",
+  "overall": {
+    "num_boards": 6000,
+    "valid": 0.06666666666666667,
+    "valid_writeback": 0.06666666666666667,
+    "violations": 35.47533333333333,
+    "violations_writeback": 35.47533333333333,
+    "mdlm_style_errors": 35.25266666666667,
+    "mdlm_style_errors_writeback": 35.25266666666667,
+    "cell_accuracy": 0.8701572916666668,
+    "blank_cell_accuracy": 0.7721266000910861,
+    "cell_accuracy_writeback": 0.8701572916666668,
+    "clue_kept": 1.0,
+    "inference_seconds_per_board": 0.014174025907976708,
+    "blank_cell_accuracy_board_mean": 0.788749347060952,
+    "valid_count": 400,
+    "valid_bootstrap_95_ci": [
+      0.0605,
+      0.073
+    ],
+    "valid_writeback_count": 400,
+    "valid_writeback_bootstrap_95_ci": [
+      0.0605,
+      0.073
+    ]
+  },
+  "by_difficulty": {
+    "easy": {
+      "num_boards": 2042,
+      "valid": 0.19539666993143975,
+      "valid_writeback": 0.19539666993143975,
+      "violations": 8.32615083251714,
+      "violations_writeback": 8.32615083251714,
+      "mdlm_style_errors": 8.266405484818804,
+      "mdlm_style_errors_writeback": 8.266405484818804,
+      "cell_accuracy": 0.9879579609451518,
+      "blank_cell_accuracy": 0.9762571813068771,
+      "cell_accuracy_writeback": 0.9879579609451518,
+      "clue_kept": 1.0,
+      "inference_seconds_per_board": 0.01417383323938426,
+      "blank_cell_accuracy_board_mean": 0.9762438581915553,
+      "valid_count": 399,
+      "valid_bootstrap_95_ci": [
+        0.17874632713026445,
+        0.21253672869735554
+      ],
+      "valid_writeback_count": 399,
+      "valid_writeback_bootstrap_95_ci": [
+        0.17874632713026445,
+        0.21253672869735554
+      ]
+    },
+    "hard": {
+      "num_boards": 1979,
+      "valid": 0.0,
+      "valid_writeback": 0.0,
+      "violations": 68.43203638201112,
+      "violations_writeback": 68.43203638201112,
+      "mdlm_style_errors": 68.02577059120767,
+      "mdlm_style_errors_writeback": 68.02577059120767,
+      "cell_accuracy": 0.7032379042445679,
+      "blank_cell_accuracy": 0.5323411559117878,
+      "cell_accuracy_writeback": 0.7032379042445679,
+      "clue_kept": 1.0,
+      "inference_seconds_per_board": 0.014174182951583472,
+      "blank_cell_accuracy_board_mean": 0.5323751921209118,
+      "valid_count": 0,
+      "valid_bootstrap_95_ci": [
+        0.0,
+        0.0
+      ],
+      "valid_writeback_count": 0,
+      "valid_writeback_bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "medium": {
+      "num_boards": 1979,
+      "valid": 0.0005053057099545225,
+      "valid_writeback": 0.0005053057099545225,
+      "violations": 30.532086912582113,
+      "violations_writeback": 30.532086912582113,
+      "mdlm_style_errors": 30.324911571500756,
+      "mdlm_style_errors_writeback": 30.324911571500756,
+      "cell_accuracy": 0.9155259127084385,
+      "blank_cell_accuracy": 0.8517069607629798,
+      "cell_accuracy_writeback": 0.9155259127084385,
+      "clue_kept": 1.0,
+      "inference_seconds_per_board": 0.014174067666424412,
+      "blank_cell_accuracy_board_mean": 0.8516602419056453,
+      "valid_count": 1,
+      "valid_bootstrap_95_ci": [
+        0.0,
+        0.0015159171298635675
+      ],
+      "valid_writeback_count": 1,
+      "valid_writeback_bootstrap_95_ci": [
+        0.0,
+        0.0015159171298635675
+      ]
+    }
+  },
+  "forward_passes_per_board": 12,
+  "total_inference_seconds": 85.04415544786025
+}

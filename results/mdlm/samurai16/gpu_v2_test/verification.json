@@ -1,0 +1,17 @@
+{
+  "num_boards": 6000,
+  "all_given_clues_preserved": true,
+  "canonical_checker_boards_verified": 19,
+  "valid_count": 400,
+  "same_data_sha256_as_ncm": true,
+  "ncm_only": 612,
+  "mdlm_only": 154,
+  "mcnemar_exact_two_sided_p": 2.198495836004931e-65,
+  "original_vs_rerun": {
+    "old_solved": 399,
+    "rerun_solved": 400,
+    "solved_in_both": 353,
+    "solve_outcomes_differ": 93,
+    "error_count_correlation": 0.9780800598681807
+  }
+}

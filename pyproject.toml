@@ -1,0 +1,43 @@
+[project]
+name = "ncm-csp"
+version = "0.1.0"
+description = "Coarse-to-fine (Next-Concept Model) generation vs. AR and masked diffusion on constraint-satisfaction problems"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.3",
+    "python-sat>=1.8.dev0",  # SAT-backed uniqueness checks for Samurai Sudoku
+    "networkx>=3.2",
+    "scipy>=1.12",           # bootstrap CIs, McNemar
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+    "omegaconf>=2.3.1",
+    "hydra-core>=1.3.8",
+    "transformers>=4.51",
+    "huggingface-hub[cli]>=2.5.0",
+    "regex>=2026.12.2",
+    "rouge-score>=0.1.2",
+    "sacrebleu>=2.6.0",
+]
+
+[project.optional-dependencies]
+scrape = ["requests>=2.31", "beautifulsoup4>=4.12"]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shared", "src/approaches"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

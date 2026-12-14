@@ -1,0 +1,3 @@
+defaults: [base]
+model: ncm
+generation_steps: 12  # ~12 parallel steps per the NCM paper
