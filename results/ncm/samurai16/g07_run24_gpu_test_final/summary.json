@@ -1,0 +1,122 @@
+{
+  "checkpoint": "ckpt_latest.pt",
+  "checkpoint_sha256": "0d8d1d80373c2a2596a7384779f02375ad18829242f95e51f6ef813b08ae10a2",
+  "tokenizer": "model_epoch3.pt",
+  "tokenizer_sha256": "c9e4399b095e39a66ec8c31c304b8325ab58a75c4d379f7b85a049eb177316c1",
+  "data": "samurai_16_test.pt",
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "checkpoint_step": 50000,
+  "weights": "ema",
+  "decoding": "soft",
+  "soft_temperature": 3.75,
+  "device": "cuda",
+  "precision": "bf16",
+  "torch_version": "2.15.0+cu132",
+  "num_boards": 6000,
+  "batch_size": 16,
+  "overall": {
+    "num_boards": 6000,
+    "valid": 0.154,
+    "valid_writeback": 0.1545,
+    "violations": 143.43316666666666,
+    "violations_writeback": 125.0085,
+    "mdlm_style_errors": 132.84633333333332,
+    "mdlm_style_errors_writeback": 120.33433333333333,
+    "cell_accuracy": 0.8795067708333333,
+    "blank_cell_accuracy": 0.7949436013380928,
+    "cell_accuracy_writeback": 0.8831584635416667,
+    "clue_kept": 0.5785,
+    "inference_seconds_per_board": 0.012622355387672238,
+    "blank_cell_accuracy_board_mean": 0.8105390746619959,
+    "valid_bootstrap_95_ci": [
+      0.145,
+      0.16316666666666665
+    ],
+    "valid_count": 924,
+    "valid_writeback_bootstrap_95_ci": [
+      0.14533333333333334,
+      0.16366666666666665
+    ],
+    "valid_writeback_count": 927
+  },
+  "by_difficulty": {
+    "easy": {
+      "num_boards": 2042,
+      "valid": 0.4505386875612145,
+      "valid_writeback": 0.4520078354554358,
+      "violations": 3.778648383937316,
+      "violations_writeback": 3.725269343780607,
+      "mdlm_style_errors": 3.7536728697355533,
+      "mdlm_style_errors_writeback": 3.7154750244857984,
+      "cell_accuracy": 0.9920203079089128,
+      "blank_cell_accuracy": 0.9842893825283028,
+      "cell_accuracy_writeback": 0.9920317856268364,
+      "clue_kept": 0.9853085210577864,
+      "inference_seconds_per_board": 0.012735173409720697,
+      "blank_cell_accuracy_board_mean": 0.9842784076790774,
+      "valid_bootstrap_95_ci": [
+        0.4289911851126347,
+        0.4720861900097943
+      ],
+      "valid_count": 920,
+      "valid_writeback_bootstrap_95_ci": [
+        0.43046033300685604,
+        0.47355533790401566
+      ],
+      "valid_writeback_count": 923
+    },
+    "hard": {
+      "num_boards": 1979,
+      "valid": 0.0,
+      "valid_writeback": 0.0,
+      "violations": 390.2435573521981,
+      "violations_writeback": 335.8655886811521,
+      "mdlm_style_errors": 358.86760990399193,
+      "mdlm_style_errors_writeback": 322.04042445679636,
+      "cell_accuracy": 0.7152010169277413,
+      "blank_cell_accuracy": 0.5681950379516262,
+      "cell_accuracy_writeback": 0.7259896886053563,
+      "clue_kept": 0.0,
+      "inference_seconds_per_board": 0.012564125957245554,
+      "blank_cell_accuracy_board_mean": 0.5682378543126024,
+      "valid_bootstrap_95_ci": [
+        0.0,
+        0.0
+      ],
+      "valid_count": 0,
+      "valid_writeback_bootstrap_95_ci": [
+        0.0,
+        0.0
+      ],
+      "valid_writeback_count": 0
+    },
+    "medium": {
+      "num_boards": 1979,
+      "valid": 0.00202122283981809,
+      "valid_writeback": 0.00202122283981809,
+      "violations": 40.72309247094492,
+      "violations_writeback": 39.295603840323395,
+      "mdlm_style_errors": 40.027286508337546,
+      "mdlm_style_errors_writeback": 38.95957554320364,
+      "cell_accuracy": 0.9277172025012633,
+      "blank_cell_accuracy": 0.8735840008205276,
+      "cell_accuracy_writeback": 0.927988014780192,
+      "clue_kept": 0.7372410308236483,
+      "inference_seconds_per_board": 0.012564175317834672,
+      "blank_cell_accuracy_board_mean": 0.8735700989422234,
+      "valid_bootstrap_95_ci": [
+        0.0005053057099545225,
+        0.00404244567963618
+      ],
+      "valid_count": 4,
+      "valid_writeback_bootstrap_95_ci": [
+        0.0005053057099545225,
+        0.00404244567963618
+      ],
+      "valid_writeback_count": 4
+    }
+  },
+  "forward_passes_per_board": 12,
+  "total_inference_seconds": 75.73413232603343,
+  "gpu_name": "NVIDIA H200"
+}

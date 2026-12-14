@@ -1,0 +1,17 @@
+{
+  "checkpoint": "ckpt_latest.pt",
+  "checkpoint_sha256": "0d8d1d80373c2a2596a7384779f02375ad18829242f95e51f6ef813b08ae10a2",
+  "tokenizer": "model_epoch3.pt",
+  "tokenizer_sha256": "c9e4399b095e39a66ec8c31c304b8325ab58a75c4d379f7b85a049eb177316c1",
+  "data": "samurai_16_test.pt",
+  "data_sha256": "29de6b702a0e9c2e2c95adfedc694c9e0f855009afd91ac5abbc8c642d4e9b8a",
+  "checkpoint_step": 50000,
+  "weights": "ema",
+  "decoding": "soft",
+  "soft_temperature": 3.75,
+  "device": "cuda",
+  "precision": "bf16",
+  "torch_version": "2.15.0+cu132",
+  "num_boards": 6000,
+  "batch_size": 16
+}

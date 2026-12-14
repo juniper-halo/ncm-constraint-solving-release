@@ -21,11 +21,11 @@ overlapping 16×16 grids, 1,280 cells, serialized to 1,359 tokens.
 
 On 6,000 held-out Samurai puzzles, scoring a board as solved only if every constraint holds:
 
-| Model | Solve rate | Forward passes per board |
-| --- | ---: | ---: |
-| NCM | **14.30%** | 12 |
-| MDLM | 6.67% | 12 |
-| AR | 0.00% | 1,359 |
+| Model | Solved | Solve rate | Forward passes per board |
+| --- | ---: | ---: | ---: |
+| NCM | 924 | **15.40%** | 12 |
+| MDLM | 400 | 6.67% | 12 |
+| AR | 0 | 0.00% | 1,359 |
 
 ## Building the environment
 
